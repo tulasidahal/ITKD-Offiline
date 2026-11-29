@@ -1,0 +1,104 @@
+{
+  "affected_p4_pairs": 0,
+  "affected_symbols": [
+    "CREST",
+    "DLBS",
+    "ECL",
+    "HPPL",
+    "JFL",
+    "NADEP",
+    "RSML",
+    "SHLB",
+    "SNLI"
+  ],
+  "availability_basis": "modeled EPS calendar; current adjusted price vintage; observation time only",
+  "changed_source_snapshots": 117,
+  "current_candidate_counts": {
+    "P2": 34
+  },
+  "current_output_counts": {
+    "EDGE": 1840,
+    "P1": 35,
+    "P2": 52,
+    "P3": 20
+  },
+  "elapsed_before_commit_seconds": 0.14131449999877077,
+  "elapsed_including_commit_seconds": 0.162578499999654,
+  "end": "2026-11-05",
+  "evaluated_present_outputs": 1947,
+  "full_recompute_checked": true,
+  "input_rows": 5894,
+  "journal": "G:\\downloads\\researches\\PUBLIC_REPOS\\new\\itkd_shadow_icde2027_repository\\replayed\\shard_03\\journal.sqlite",
+  "market_shard": 3,
+  "market_shard_count": 32,
+  "market_universe_count": 284,
+  "observed_at": "2026-11-29T09:01:54.738207+00:00",
+  "observed_day_coverage": [
+    {
+      "adjusted": 9,
+      "date": "2026-11-02",
+      "raw": 9,
+      "trade": 9
+    },
+    {
+      "adjusted": 9,
+      "date": "2026-11-03",
+      "raw": 9,
+      "trade": 9
+    },
+    {
+      "adjusted": 8,
+      "date": "2026-11-04",
+      "raw": 8,
+      "trade": 8
+    },
+    {
+      "adjusted": 9,
+      "date": "2026-11-05",
+      "raw": 9,
+      "trade": 9
+    }
+  ],
+  "output_versions_written": 1947,
+  "p4_cohort_symbols": [],
+  "p4_scope_note": "P4 is cohort-limited, not full-market pairwise.",
+  "rows_by_source": {
+    "adjusted": 35,
+    "eps": 162,
+    "raw": 35,
+    "trade": 5662
+  },
+  "scope": {
+    "adjusted_date_mode": "epoch",
+    "adjusted_model": "livedata.DaywiseAdjusted",
+    "clickhouse_table": "floorsheet_data",
+    "eps_model": "fundamentals.SymbolFundamentalDataAll",
+    "market_shard_count": 32,
+    "max_symbols_per_shard": 64,
+    "mysql_alias": "default",
+    "p4_symbols": [],
+    "raw_date_mode": "iso",
+    "raw_model": "livedata.DaywiseLiveData",
+    "rule_version": "research-unified-modeled-v1",
+    "symbols": [
+      "CREST",
+      "DLBS",
+      "ECL",
+      "HPPL",
+      "JFL",
+      "NADEP",
+      "RSML",
+      "SHLB",
+      "SNLI"
+    ],
+    "universe_basis": "utils.symbol_sector.SECTOR_SYMBOL_DATA; all sectors except Debentures and Mutual Funds",
+    "universe_sha256": "16ccd3c3aefd7143e8af7a99192bf2a454aebe661ecd20c5d8a6c9c74bef99f3"
+  },
+  "source_read_seconds": 0.054004099998564925,
+  "start": "2026-11-02",
+  "status": "observed_shadow_complete",
+  "tick": 1,
+  "tombstones": 0,
+  "universe_basis": "utils.symbol_sector.SECTOR_SYMBOL_DATA; all sectors except Debentures and Mutual Funds",
+  "universe_sha256": "16ccd3c3aefd7143e8af7a99192bf2a454aebe661ecd20c5d8a6c9c74bef99f3"
+}

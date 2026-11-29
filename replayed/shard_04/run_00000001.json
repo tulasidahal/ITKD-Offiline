@@ -1,0 +1,104 @@
+{
+  "affected_p4_pairs": 0,
+  "affected_symbols": [
+    "BHCL",
+    "GMFIL",
+    "NICA",
+    "NLG",
+    "SKHEL",
+    "SKHL",
+    "SOPL",
+    "UAIL",
+    "UNHPL"
+  ],
+  "availability_basis": "modeled EPS calendar; current adjusted price vintage; observation time only",
+  "changed_source_snapshots": 117,
+  "current_candidate_counts": {
+    "P2": 50
+  },
+  "current_output_counts": {
+    "EDGE": 2397,
+    "P1": 36,
+    "P2": 54,
+    "P3": 24
+  },
+  "elapsed_before_commit_seconds": 0.27783869999984745,
+  "elapsed_including_commit_seconds": 0.30326399999830755,
+  "end": "2026-11-05",
+  "evaluated_present_outputs": 2511,
+  "full_recompute_checked": true,
+  "input_rows": 10718,
+  "journal": "G:\\downloads\\researches\\PUBLIC_REPOS\\new\\itkd_shadow_icde2027_repository\\replayed\\shard_04\\journal.sqlite",
+  "market_shard": 4,
+  "market_shard_count": 32,
+  "market_universe_count": 284,
+  "observed_at": "2026-11-29T09:01:55.016237+00:00",
+  "observed_day_coverage": [
+    {
+      "adjusted": 9,
+      "date": "2026-11-02",
+      "raw": 9,
+      "trade": 9
+    },
+    {
+      "adjusted": 9,
+      "date": "2026-11-03",
+      "raw": 9,
+      "trade": 9
+    },
+    {
+      "adjusted": 9,
+      "date": "2026-11-04",
+      "raw": 9,
+      "trade": 9
+    },
+    {
+      "adjusted": 9,
+      "date": "2026-11-05",
+      "raw": 9,
+      "trade": 9
+    }
+  ],
+  "output_versions_written": 2511,
+  "p4_cohort_symbols": [],
+  "p4_scope_note": "P4 is cohort-limited, not full-market pairwise.",
+  "rows_by_source": {
+    "adjusted": 36,
+    "eps": 135,
+    "raw": 36,
+    "trade": 10511
+  },
+  "scope": {
+    "adjusted_date_mode": "epoch",
+    "adjusted_model": "livedata.DaywiseAdjusted",
+    "clickhouse_table": "floorsheet_data",
+    "eps_model": "fundamentals.SymbolFundamentalDataAll",
+    "market_shard_count": 32,
+    "max_symbols_per_shard": 64,
+    "mysql_alias": "default",
+    "p4_symbols": [],
+    "raw_date_mode": "iso",
+    "raw_model": "livedata.DaywiseLiveData",
+    "rule_version": "research-unified-modeled-v1",
+    "symbols": [
+      "BHCL",
+      "GMFIL",
+      "NICA",
+      "NLG",
+      "SKHEL",
+      "SKHL",
+      "SOPL",
+      "UAIL",
+      "UNHPL"
+    ],
+    "universe_basis": "utils.symbol_sector.SECTOR_SYMBOL_DATA; all sectors except Debentures and Mutual Funds",
+    "universe_sha256": "16ccd3c3aefd7143e8af7a99192bf2a454aebe661ecd20c5d8a6c9c74bef99f3"
+  },
+  "source_read_seconds": 0.12677099999928032,
+  "start": "2026-11-02",
+  "status": "observed_shadow_complete",
+  "tick": 1,
+  "tombstones": 0,
+  "universe_basis": "utils.symbol_sector.SECTOR_SYMBOL_DATA; all sectors except Debentures and Mutual Funds",
+  "universe_sha256": "16ccd3c3aefd7143e8af7a99192bf2a454aebe661ecd20c5d8a6c9c74bef99f3"
+}

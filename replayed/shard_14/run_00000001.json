@@ -1,0 +1,108 @@
+{
+  "affected_p4_pairs": 0,
+  "affected_symbols": [
+    "AHPC",
+    "AKPL",
+    "BHDC",
+    "EDBL",
+    "GBLBS",
+    "GLBSL",
+    "KHPL",
+    "MLBBL",
+    "MSLB",
+    "NIL",
+    "UHEWA"
+  ],
+  "availability_basis": "modeled EPS calendar; current adjusted price vintage; observation time only",
+  "changed_source_snapshots": 143,
+  "current_candidate_counts": {
+    "P2": 63
+  },
+  "current_output_counts": {
+    "EDGE": 1860,
+    "P1": 44,
+    "P2": 66,
+    "P3": 33
+  },
+  "elapsed_before_commit_seconds": 0.11942120000094292,
+  "elapsed_including_commit_seconds": 0.14050940000015544,
+  "end": "2026-11-05",
+  "evaluated_present_outputs": 2003,
+  "full_recompute_checked": true,
+  "input_rows": 3984,
+  "journal": "G:\\downloads\\researches\\PUBLIC_REPOS\\new\\itkd_shadow_icde2027_repository\\replayed\\shard_14\\journal.sqlite",
+  "market_shard": 14,
+  "market_shard_count": 32,
+  "market_universe_count": 284,
+  "observed_at": "2026-11-29T09:01:58.043886+00:00",
+  "observed_day_coverage": [
+    {
+      "adjusted": 11,
+      "date": "2026-11-02",
+      "raw": 11,
+      "trade": 11
+    },
+    {
+      "adjusted": 11,
+      "date": "2026-11-03",
+      "raw": 11,
+      "trade": 11
+    },
+    {
+      "adjusted": 11,
+      "date": "2026-11-04",
+      "raw": 11,
+      "trade": 11
+    },
+    {
+      "adjusted": 11,
+      "date": "2026-11-05",
+      "raw": 11,
+      "trade": 11
+    }
+  ],
+  "output_versions_written": 2003,
+  "p4_cohort_symbols": [],
+  "p4_scope_note": "P4 is cohort-limited, not full-market pairwise.",
+  "rows_by_source": {
+    "adjusted": 44,
+    "eps": 271,
+    "raw": 44,
+    "trade": 3625
+  },
+  "scope": {
+    "adjusted_date_mode": "epoch",
+    "adjusted_model": "livedata.DaywiseAdjusted",
+    "clickhouse_table": "floorsheet_data",
+    "eps_model": "fundamentals.SymbolFundamentalDataAll",
+    "market_shard_count": 32,
+    "max_symbols_per_shard": 64,
+    "mysql_alias": "default",
+    "p4_symbols": [],
+    "raw_date_mode": "iso",
+    "raw_model": "livedata.DaywiseLiveData",
+    "rule_version": "research-unified-modeled-v1",
+    "symbols": [
+      "AHPC",
+      "AKPL",
+      "BHDC",
+      "EDBL",
+      "GBLBS",
+      "GLBSL",
+      "KHPL",
+      "MLBBL",
+      "MSLB",
+      "NIL",
+      "UHEWA"
+    ],
+    "universe_basis": "utils.symbol_sector.SECTOR_SYMBOL_DATA; all sectors except Debentures and Mutual Funds",
+    "universe_sha256": "16ccd3c3aefd7143e8af7a99192bf2a454aebe661ecd20c5d8a6c9c74bef99f3"
+  },
+  "source_read_seconds": 0.03623359999983222,
+  "start": "2026-11-02",
+  "status": "observed_shadow_complete",
+  "tick": 1,
+  "tombstones": 0,
+  "universe_basis": "utils.symbol_sector.SECTOR_SYMBOL_DATA; all sectors except Debentures and Mutual Funds",
+  "universe_sha256": "16ccd3c3aefd7143e8af7a99192bf2a454aebe661ecd20c5d8a6c9c74bef99f3"
+}
