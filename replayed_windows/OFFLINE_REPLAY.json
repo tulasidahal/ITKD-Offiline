@@ -1,0 +1,6 @@
+{
+  "status": "all_source_calls_replayed",
+  "input_manifest_sha256": "a505288fc335266f064bedcc824ffe5580c5716e1416d21be0ac591fda2014a7",
+  "source_calls": 34,
+  "timing_note": "File replay only; recorded source timings are observations from the capture, not offline SQL execution. New kernel timings are machine-specific."
+}
