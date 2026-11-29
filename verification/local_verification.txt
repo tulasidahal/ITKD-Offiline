@@ -1,0 +1,11 @@
+MATCH journal source and output versions 32 artifacts
+MATCH market_run_summary.json 1 artifacts
+PASS: selected captured server results reproduced; production timing and historical paper parity are not tested.
+
+Windows manifest replacement adapter validation (Linux, Python 3.13, NumPy 2.3.5, minimal Django command harness):
+- Three adapter unit tests passed: transient WinError 5/32/33 recovery, permanent error propagation, unrelated error propagation.
+- Full 34-call replay with one injected WinError 5 when replacing an existing market manifest completed.
+- MATCH journal source and output versions 32 artifacts
+- MATCH market_run_summary.json 1 artifacts
+- PASS: selected captured server results reproduced.
+- Native Windows complete replay remains pending. No comparator tolerance or input/source hashes changed.

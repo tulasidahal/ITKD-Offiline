@@ -1,0 +1,23 @@
+{
+  "app": "itkd_shadow",
+  "source_capture": "itkd_november",
+  "source_calls": 34,
+  "source_output_hashes_verified": 66,
+  "capture_manifest_verified": true,
+  "local_test_python": "3.13.5",
+  "local_test_harness": "minimal Django command/settings substitute; real Django integration not tested here",
+  "original_server_python": "3.12.3",
+  "original_server_packages": {
+    "Django": "4.2",
+    "numpy": "2.2.3",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "clickhouse-driver": "0.2.9"
+  },
+  "strict_comparison": [
+    "MATCH journal source and output versions captured 32 replayed 32",
+    "MATCH market_run_summary.json captured 1 replayed 1",
+    "Selected deterministic artifacts match. Timing, SQL execution and original paper parity are not established by this check."
+  ],
+  "data_redistribution": "pending author/data-owner clearance; private capture classification preserved"
+}
