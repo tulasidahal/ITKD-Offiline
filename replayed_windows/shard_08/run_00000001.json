@@ -1,0 +1,98 @@
+{
+  "affected_p4_pairs": 0,
+  "affected_symbols": [
+    "KBSH",
+    "NLIC",
+    "NWCL",
+    "RLFL",
+    "SAIL",
+    "VLBS"
+  ],
+  "availability_basis": "modeled EPS calendar; current adjusted price vintage; observation time only",
+  "changed_source_snapshots": 78,
+  "current_candidate_counts": {
+    "P2": 32
+  },
+  "current_output_counts": {
+    "EDGE": 1205,
+    "P1": 24,
+    "P2": 36,
+    "P3": 15
+  },
+  "elapsed_before_commit_seconds": 0.07703009999931965,
+  "elapsed_including_commit_seconds": 0.09048310000071069,
+  "end": "2026-11-05",
+  "evaluated_present_outputs": 1280,
+  "full_recompute_checked": true,
+  "input_rows": 2573,
+  "journal": "G:\\downloads\\researches\\PUBLIC_REPOS\\new\\itkd_shadow_icde2027_repository\\replayed_windows\\shard_08\\journal.sqlite",
+  "market_shard": 8,
+  "market_shard_count": 32,
+  "market_universe_count": 284,
+  "observed_at": "2026-11-29T09:11:33.652341+00:00",
+  "observed_day_coverage": [
+    {
+      "adjusted": 6,
+      "date": "2026-11-02",
+      "raw": 6,
+      "trade": 6
+    },
+    {
+      "adjusted": 6,
+      "date": "2026-11-03",
+      "raw": 6,
+      "trade": 6
+    },
+    {
+      "adjusted": 6,
+      "date": "2026-11-04",
+      "raw": 6,
+      "trade": 6
+    },
+    {
+      "adjusted": 6,
+      "date": "2026-11-05",
+      "raw": 6,
+      "trade": 6
+    }
+  ],
+  "output_versions_written": 1280,
+  "p4_cohort_symbols": [],
+  "p4_scope_note": "P4 is cohort-limited, not full-market pairwise.",
+  "rows_by_source": {
+    "adjusted": 24,
+    "eps": 110,
+    "raw": 24,
+    "trade": 2415
+  },
+  "scope": {
+    "adjusted_date_mode": "epoch",
+    "adjusted_model": "livedata.DaywiseAdjusted",
+    "clickhouse_table": "floorsheet_data",
+    "eps_model": "fundamentals.SymbolFundamentalDataAll",
+    "market_shard_count": 32,
+    "max_symbols_per_shard": 64,
+    "mysql_alias": "default",
+    "p4_symbols": [],
+    "raw_date_mode": "iso",
+    "raw_model": "livedata.DaywiseLiveData",
+    "rule_version": "research-unified-modeled-v1",
+    "symbols": [
+      "KBSH",
+      "NLIC",
+      "NWCL",
+      "RLFL",
+      "SAIL",
+      "VLBS"
+    ],
+    "universe_basis": "utils.symbol_sector.SECTOR_SYMBOL_DATA; all sectors except Debentures and Mutual Funds",
+    "universe_sha256": "16ccd3c3aefd7143e8af7a99192bf2a454aebe661ecd20c5d8a6c9c74bef99f3"
+  },
+  "source_read_seconds": 0.02219610000065586,
+  "start": "2026-11-02",
+  "status": "observed_shadow_complete",
+  "tick": 1,
+  "tombstones": 0,
+  "universe_basis": "utils.symbol_sector.SECTOR_SYMBOL_DATA; all sectors except Debentures and Mutual Funds",
+  "universe_sha256": "16ccd3c3aefd7143e8af7a99192bf2a454aebe661ecd20c5d8a6c9c74bef99f3"
+}
