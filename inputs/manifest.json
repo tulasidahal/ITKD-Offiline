@@ -1,0 +1,422 @@
+{
+  "format": 1,
+  "status": "complete",
+  "app": "itkd_shadow",
+  "command": "itkd_shadow_market",
+  "captured_at_utc": "2026-11-29T07:08:37.610002+00:00",
+  "python": "3.12.3",
+  "packages": {
+    "Django": "4.2",
+    "numpy": "2.2.3",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "clickhouse-driver": "0.2.9"
+  },
+  "classification": "PRIVATE_PENDING_REDISTRIBUTION_REVIEW",
+  "configuration": {
+    "$": "map",
+    "v": [
+      [
+        "mysql_alias",
+        "default"
+      ],
+      [
+        "clickhouse_table",
+        "floorsheet_data"
+      ],
+      [
+        "raw_model",
+        "livedata.DaywiseLiveData"
+      ],
+      [
+        "adjusted_model",
+        "livedata.DaywiseAdjusted"
+      ],
+      [
+        "eps_model",
+        "fundamentals.SymbolFundamentalDataAll"
+      ],
+      [
+        "raw_date_mode",
+        "iso"
+      ],
+      [
+        "adjusted_date_mode",
+        "epoch"
+      ],
+      [
+        "symbols",
+        [
+          "NABIL",
+          "SHIVM"
+        ]
+      ],
+      [
+        "p4_symbols",
+        [
+          "NABIL",
+          "SHIVM"
+        ]
+      ],
+      [
+        "max_rows_per_day",
+        250000
+      ],
+      [
+        "max_mysql_rows",
+        100000
+      ],
+      [
+        "max_universe_symbols",
+        1000
+      ],
+      [
+        "market_shard_count",
+        32
+      ]
+    ]
+  },
+  "options": {
+    "$": "map",
+    "v": [
+      [
+        "start",
+        "2026-11-02"
+      ],
+      [
+        "end",
+        "2026-11-05"
+      ],
+      [
+        "state_root",
+        null
+      ],
+      [
+        "p4_symbols",
+        null
+      ],
+      [
+        "shard_count",
+        null
+      ],
+      [
+        "max_symbols_per_shard",
+        64
+      ],
+      [
+        "max_universe_symbols",
+        null
+      ],
+      [
+        "verify",
+        true
+      ],
+      [
+        "accept_removals",
+        false
+      ],
+      [
+        "plan",
+        false
+      ],
+      [
+        "execute",
+        true
+      ],
+      [
+        "confirm_select_only",
+        true
+      ]
+    ]
+  },
+  "fresh_state": false,
+  "events": [
+    {
+      "name": "universe",
+      "file": "000000.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 2
+    },
+    {
+      "name": "preflight",
+      "file": "000001.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 8
+    },
+    {
+      "name": "fetch",
+      "file": "000002.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 26
+    },
+    {
+      "name": "fetch",
+      "file": "000003.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 65
+    },
+    {
+      "name": "fetch",
+      "file": "000004.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 104
+    },
+    {
+      "name": "fetch",
+      "file": "000005.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 117
+    },
+    {
+      "name": "fetch",
+      "file": "000006.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 117
+    },
+    {
+      "name": "fetch",
+      "file": "000007.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 130
+    },
+    {
+      "name": "fetch",
+      "file": "000008.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 169
+    },
+    {
+      "name": "fetch",
+      "file": "000009.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 130
+    },
+    {
+      "name": "fetch",
+      "file": "000010.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 78
+    },
+    {
+      "name": "fetch",
+      "file": "000011.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 91
+    },
+    {
+      "name": "fetch",
+      "file": "000012.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 130
+    },
+    {
+      "name": "fetch",
+      "file": "000013.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 143
+    },
+    {
+      "name": "fetch",
+      "file": "000014.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 117
+    },
+    {
+      "name": "fetch",
+      "file": "000015.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 104
+    },
+    {
+      "name": "fetch",
+      "file": "000016.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 143
+    },
+    {
+      "name": "fetch",
+      "file": "000017.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 104
+    },
+    {
+      "name": "fetch",
+      "file": "000018.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 104
+    },
+    {
+      "name": "fetch",
+      "file": "000019.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 117
+    },
+    {
+      "name": "fetch",
+      "file": "000020.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 104
+    },
+    {
+      "name": "fetch",
+      "file": "000021.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 91
+    },
+    {
+      "name": "fetch",
+      "file": "000022.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 78
+    },
+    {
+      "name": "fetch",
+      "file": "000023.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 182
+    },
+    {
+      "name": "fetch",
+      "file": "000024.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 130
+    },
+    {
+      "name": "fetch",
+      "file": "000025.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 104
+    },
+    {
+      "name": "fetch",
+      "file": "000026.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 78
+    },
+    {
+      "name": "fetch",
+      "file": "000027.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 156
+    },
+    {
+      "name": "fetch",
+      "file": "000028.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 143
+    },
+    {
+      "name": "fetch",
+      "file": "000029.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 156
+    },
+    {
+      "name": "fetch",
+      "file": "000030.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 117
+    },
+    {
+      "name": "fetch",
+      "file": "000031.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 130
+    },
+    {
+      "name": "fetch",
+      "file": "000032.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 117
+    },
+    {
+      "name": "fetch",
+      "file": "000033.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 117
+    }
+  ],
+  "input_files": {
+    "calls/000000.jsonl.gz": "883c030780bf0b481fde24b830d97820efae7fad50408ca08d57468089a15b5d",
+    "calls/000001.jsonl.gz": "62478783fa3e23ed0b3555e1ebcc814870b055f2713f76f5b499116a6f7fd024",
+    "calls/000002.jsonl.gz": "fbebc9aec51b72fae3ac82bd1b1588df67d9a3623a2b5e6f02e2930a16b575bb",
+    "calls/000003.jsonl.gz": "db7748add74fb1f21a778ed98805a3e76891c743c1a3a27bda2d9089476ea796",
+    "calls/000004.jsonl.gz": "b51a675e055fed26de52852ba755f971868c04c5cd75cbcebaa6c27aa096c7eb",
+    "calls/000005.jsonl.gz": "4c7277dc3c4ed58c4214f2857c745f38a26534007a39ddf7c6ab961080b83b06",
+    "calls/000006.jsonl.gz": "2a7ffbbea1583c162ce641cddbd1e1e25c0aec21af92813bb4223cec52597990",
+    "calls/000007.jsonl.gz": "95e6e78a5f8ed423cda11c0bcc83757d4dab4bde38a22a90b870bf4085dc8115",
+    "calls/000008.jsonl.gz": "f4605f1d4943026a6f97e995465d605cc26594c649c20c85cda59625c8c41346",
+    "calls/000009.jsonl.gz": "9f3d66fa15ae6a49856de92d83b5b7f89865fa78932b508da30b92af7b0645a9",
+    "calls/000010.jsonl.gz": "0391c82175101ecdd709fcf82be1dc2eba02d38fb0e12fe8b35085ed31a50942",
+    "calls/000011.jsonl.gz": "f1abea9310c2bfe64fb59eab88f6509226f6ace7f00e937f5e1278e49133f28b",
+    "calls/000012.jsonl.gz": "1551eaef0620a69e48554b95a843e2aca80e26201d28339c5d29308a15969eaa",
+    "calls/000013.jsonl.gz": "c88741812d1fee5c60b7b5d7f7b1add73dc676e6f62bb980fa99835c092aa384",
+    "calls/000014.jsonl.gz": "f566d27ddb693fdb3cf1399ac4a6b9dbad8e74757e810e9504b7f2b6b48ef147",
+    "calls/000015.jsonl.gz": "75edff574a65e4dd6d98e299a74881e872bc314501cd2847e6d4fe477b074a3a",
+    "calls/000016.jsonl.gz": "14c01932d3164c4540ac84820c60924fd61784a9b3f3f92fa020bb3f911f5b40",
+    "calls/000017.jsonl.gz": "55fd35595dfdea8e1dcd8fe37bda7a6a308c31197ca6b82995cbda55db08695d",
+    "calls/000018.jsonl.gz": "a66631120c4d36d6d283747d98f8cf84a29a661ecb12c4e4babfb6c12f37d07c",
+    "calls/000019.jsonl.gz": "026299f2d4388f7cef9436e70d330a4522a1aea200a8a1aa081e45db551fcbf0",
+    "calls/000020.jsonl.gz": "65fa3450efe28246d73227b568722a4c1dd2cad996f34a00940887aa37532ee2",
+    "calls/000021.jsonl.gz": "6c6b46c63c43f6a470eb278397f4dc3b89798bd6a2ded6d1b9c6a39d23ad2eae",
+    "calls/000022.jsonl.gz": "9f5b8fecfe4a15ca9afa9b2feafe7175fbec6158f5e247bec3815ff8023d9096",
+    "calls/000023.jsonl.gz": "de550b36eb337d3800dc60caa2d9ce88541777937a047e6baa9e648432499e3a",
+    "calls/000024.jsonl.gz": "1610b7e8aeb506088ec6cf20d89c99d0f125558ebb45c179e2949ce515b062ac",
+    "calls/000025.jsonl.gz": "ae8014d9063ee0aad451a2835cff8365c44e9ddd1fea6fb9cabe03fea1c56602",
+    "calls/000026.jsonl.gz": "bd23487e5f70317fd264f5314f2949eaa8cf6c10d56538d8c24c1af6d3e14bd4",
+    "calls/000027.jsonl.gz": "58c97399fcf679f7fd914a6895706d9028e19bf5af88a10470467ca59530e199",
+    "calls/000028.jsonl.gz": "a54d09129231275a210ef9d1d242077368581600848abb2dc076112f773b739e",
+    "calls/000029.jsonl.gz": "157825ea489eeaa5878cf47e2d5aa795782dabb4e423a293f2b24b29cca22fcb",
+    "calls/000030.jsonl.gz": "fa50cec37c3d927b4afd45ba8618ce13bb880e40fa4ecb9afb800668cc1f3d75",
+    "calls/000031.jsonl.gz": "70b51b3b370d9da89af570726bbc88abc446bf0dd72d6ed8b8e95690fd8e4c80",
+    "calls/000032.jsonl.gz": "ebfa7a53b6907891acc33dc96a6171ab5b4e94723221caada5747303eb6cc8b5",
+    "calls/000033.jsonl.gz": "d6af82d85042d43e19b3de8ffb2e6cfc76bcf3083b198bcaa4f0fcbdc5d43b35"
+  },
+  "source_code_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "apps.py": "db9fca6c85209af71d7ae58717a5a9deba7056c406f587cbfc8d72e0cff88422",
+    "evaluator.py": "a5148f6feecc26c9f6aca21969d91f67084cd8f70457bf1b71c5efa1a17a8c78",
+    "management/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "management/commands/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "management/commands/itkd_shadow_market.py": "5f3c21fef9f415ec98b1ffcf71acdd6b00ff69e20e1df18de16deb931e060e15",
+    "market.py": "a8c9899e970f10d0b91d12945ecf303e176d951427abcb647bcc54a77479b8bb",
+    "research_engine.py": "a6380529bddec76cb077cf9294ffafa3a5bf63122b71ff4e60f2305e05b855ae",
+    "sources.py": "d7ec142889519cfaf8da65ce03758cf4b8299c555c0903be5ed65e184338ea13",
+    "state.py": "75bb8b3e807e97aed82f478c8e3fd16913e7c62f6187c91df7be6af6cc493845"
+  },
+  "timing_note": "Capture overhead present; do not use as original production latency or SQL benchmark."
+}
